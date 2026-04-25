@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvoiceX | Digital invoice</title>
+    <link rel="stylesheet" href="Project2-DigitalInvoice-style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="invoice">
+            <header class="invoice-header">
+                <div class="logo-box">
+                    <div class="logo-circle">IX</div>
+                    <div class="logo-text">InvoiceX</div>
+                </div>
+
+                <p class="tagline">Smart Digital Billing System</p>
+                <div class="invoice-meta">
+                    <div>
+                        <span>Invoice No</span>
+                        <strong>#IX-2026-0424</strong>
+                    </div>
+                    <div>
+                        <span>Date</span>
+                        <strong>24 April 2026</strong>
+                    </div>
+                </div>
+            </header>
+
+            <section class="customer">
+                <h3>Customers Details</h3>
+                <div class="info">
+                    <p><span>Name:</span>Noor Fatima</p>
+                    <p><span>Phone:</span>+92 300-1234567</p>
+                    <p><span>Email:</span>NoorFatima@gmail.com</p>
+                    <p><span>Address:</span>Punjab,Pakistan</p>
+                </div>
+            </section>
+
+            <section class="items">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Gaming Keyboard</td>
+                        <td>1</td>
+                        <td>$85</td>
+                        <td>$85</td>
+                        </tr>
+
+                        <tr>
+                            <td>Gaming Mouse</td>
+                            <td>1</td>
+                            <td>$45</td>
+                            <td>$45</td>
+                        </tr>
+
+                        <tr>
+                            <td>Usb-C Cable</td>
+                            <td>2</td>
+                            <td>$10</td>
+                            <td>$20</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="summary">
+                <div class="row">
+                    <span>Subtotal</span>
+                <span>$150</span>
+            </div>
+
+            <div class="row">
+                <span>Tax(10%)</span>
+                <span>$15</span>
+            </div>
+
+            <div class="row total">
+                <span>Total</span>
+                <span>$165</span>
+            </div>
+            </section>
+
+            <footer>
+                <p>Powered by InvoiceX.Smart Billing Made Simple</p>
+                <button onclick="window.print()">Print Invoice</button>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

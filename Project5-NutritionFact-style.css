@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #d4fc79, #96e6a1);
+    color: #333;
+}
+
+header{
+    text-align: center;
+    padding: 40px;
+    color: #fff;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+header p{
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.nutrition-card{
+    background: #fff;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.nutrition-card h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.nutrition-card p{
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.row:last-child{
+    border-bottom: none;
+}
+
+.row.sub{
+    padding-left: 15px;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.footer-text{
+    font-size: 12px;
+    margin-top: 15px;
+    color: #666;
+}
+
+.tips{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.tips h2{
+    margin-bottom: 20px;
+}
+
+.tip-cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tip{
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.tip:hover{
+    transform: translateY(-8px);
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 30px;
+}

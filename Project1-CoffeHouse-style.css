@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial,sans-serif;
+}
+
+body {
+    background: #1e1208;
+    color: white;
+}
+
+.navbar{
+display:flex;
+justify-content: space-between;
+padding: 15px 40px;
+background: rgba(0, 0, 0, 0.7);
+position: fixed;
+width: 100%;
+top: 0;
+}
+
+    .nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    width: 30px;
+    height: 30px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: orange;
+}
+
+.hero{
+    height: 100vh;
+    background: url(https://img.freepik.com/free-vector/top-view-cup-coffee-with-roasted-beans_52683-32340.jpg)no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1{
+  font-size: 50px;
+}
+
+.hero-content button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: orange;
+    color: white;
+    cursor: pointer;
+}
+
+.menu{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.menu-container{
+    max-width: 800px;
+    margin: auto;
+}
+
+.menu-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3a2a1f;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.menu-card{
+    transition: 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.menu-card i{
+    margin-right: 10px;
+    color: orange;
+}
+
+.about{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact{
+    padding: 80px 20px;
+    text-align: center;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact input,.contact textarea{
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.contact button{
+    background: orange;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+@media(max-width:768px){
+    .hero-content h1{
+        font-size: 30px;
+    }
+
+    .navbar{
+        flex-direction: column;
+        text-align: center;
+    }
+}
