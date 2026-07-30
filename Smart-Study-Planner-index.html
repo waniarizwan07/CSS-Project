@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner Pro</title>
+    <link rel="stylesheet" href="Smart-Study-Planner-style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>
+        <span class="material-icons">menu_book</span>
+        Study Planner Pro
+    </h2>
+
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+   
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle Navigation">
+        <span class="material-icons icon-menu">menu</span>
+        <span class="material-icons icon-close">close</span>
+    </label>
+
+    
+    <nav class="nav-menu">
+        <a href="#home">
+            <span class="material-icons">home</span> Home
+        </a>
+        <a href="#dashboard">
+            <span class="material-icons">dashboard</span> Dashboard
+        </a>
+        <a href="#schedule">
+            <span class="material-icons">calendar_month</span> Schedule
+        </a>
+        <a href="#tasks">
+            <span class="material-icons">task_alt</span> Tasks
+        </a>
+        <a href="#goals">
+            <span class="material-icons">flag</span> Goals
+        </a>
+        <a href="#tips">
+            <span class="material-icons">tips_and_updates</span> Tips
+        </a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>
+            Plan Smart. Study Better. Achieve More
+            <span class="material-icons">rocket_launch</span>
+        </h1>
+
+        <p>A modern student productivity dashboard for better results</p>
+
+        <a class="button" href="#dashboard">
+            <span class="material-icons">arrow_forward</span>
+            Explore Dashboard
+        </a>
+    </div>
+</section>
+
+<section id="dashboard" class="section fade-in">
+    <h2>
+        <span class="material-icons">bar_chart</span>
+        Dashboard
+    </h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">event_note</span>
+                Planner
+            </h3>
+            <p>Weekly schedule active</p>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">check_circle</span>
+                Tasks
+            </h3>
+            <p>8 / 12 Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">trending_up</span>
+                Progress
+            </h3>
+            <div class="bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">schedule</span>
+                Exams
+            </h3>
+            <p>2 upcoming</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="schedule" class="section slide-up">
+    <h2>
+        <span class="material-icons">calendar_month</span>
+        Study Schedule
+    </h2>
+
+    <div class="table">
+        <div class="row head">
+            <div>Day</div>
+            <div>Subject</div>
+            <div>Time</div>
+        </div>
+
+        <div class="row"><div>Monday</div><div>Math</div><div>9-10 AM</div></div>
+        <div class="row"><div>Tuesday</div><div>Physics</div><div>10-11 AM</div></div>
+        <div class="row"><div>Wednesday</div><div>English</div><div>11-12 PM</div></div>
+    </div>
+</section>
+
+<section id="tasks" class="section fade-in">
+    <h2>
+        <span class="material-icons">task_alt</span>
+        Tasks
+    </h2>
+
+    <div class="task high">
+        <span class="material-icons">priority_high</span>
+        Complete Math Assignment
+    </div>
+
+    <div class="task medium">
+        <span class="material-icons">bolt</span>
+        Revise Physics Notes
+    </div>
+
+    <div class="task low">
+        <span class="material-icons">eco</span>
+        Read English Chapter
+    </div>
+</section>
+
+<section id="goals" class="section slide-up">
+    <h2>
+        <span class="material-icons">flag</span>
+        Goals
+    </h2>
+
+    <ul class="list">
+        <li>Study 5 hours daily</li>
+        <li>Complete assignments on time</li>
+        <li>Revise weekly</li>
+    </ul>
+</section>
+
+<section id="tips" class="section fade-in">
+    <h2>
+        <span class="material-icons">tips_and_updates</span>
+        Study Tips
+    </h2>
+
+    <div class="tip">
+        <span class="material-icons">timer</span>
+        Work–Break Cycle Method (25 + 5 min)
+    </div>
+
+    <div class="tip">
+        <span class="material-icons">do_not_disturb_on</span>
+        Avoid distractions
+    </div>
+
+    <div class="tip">
+        <span class="material-icons">bedtime</span>
+        Revise before sleeping
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Study Planner Pro</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner Pro</title>
+    <link rel="stylesheet" href="Smart-Study-Planner-style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>
+        <span class="material-icons">menu_book</span>
+        Study Planner Pro
+    </h2>
+
+    <!-- Pure CSS Checkbox Hack (Hidden) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <!-- Hamburger Label linked to Checkbox -->
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle Navigation">
+        <span class="material-icons icon-menu">menu</span>
+        <span class="material-icons icon-close">close</span>
+    </label>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+        <a href="#home">
+            <span class="material-icons">home</span> Home
+        </a>
+        <a href="#dashboard">
+            <span class="material-icons">dashboard</span> Dashboard
+        </a>
+        <a href="#schedule">
+            <span class="material-icons">calendar_month</span> Schedule
+        </a>
+        <a href="#tasks">
+            <span class="material-icons">task_alt</span> Tasks
+        </a>
+        <a href="#goals">
+            <span class="material-icons">flag</span> Goals
+        </a>
+        <a href="#tips">
+            <span class="material-icons">tips_and_updates</span> Tips
+        </a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>
+            Plan Smart. Study Better. Achieve More
+            <span class="material-icons">rocket_launch</span>
+        </h1>
+
+        <p>A modern student productivity dashboard for better results</p>
+
+        <a class="button" href="#dashboard">
+            <span class="material-icons">arrow_forward</span>
+            Explore Dashboard
+        </a>
+    </div>
+</section>
+
+<section id="dashboard" class="section fade-in">
+    <h2>
+        <span class="material-icons">bar_chart</span>
+        Dashboard
+    </h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">event_note</span>
+                Planner
+            </h3>
+            <p>Weekly schedule active</p>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">check_circle</span>
+                Tasks
+            </h3>
+            <p>8 / 12 Completed</p>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">trending_up</span>
+                Progress
+            </h3>
+            <div class="bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>
+                <span class="material-icons">schedule</span>
+                Exams
+            </h3>
+            <p>2 upcoming</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="schedule" class="section slide-up">
+    <h2>
+        <span class="material-icons">calendar_month</span>
+        Study Schedule
+    </h2>
+
+    <div class="table">
+        <div class="row head">
+            <div>Day</div>
+            <div>Subject</div>
+            <div>Time</div>
+        </div>
+
+        <div class="row"><div>Monday</div><div>Math</div><div>9-10 AM</div></div>
+        <div class="row"><div>Tuesday</div><div>Physics</div><div>10-11 AM</div></div>
+        <div class="row"><div>Wednesday</div><div>English</div><div>11-12 PM</div></div>
+    </div>
+</section>
+
+<section id="tasks" class="section fade-in">
+    <h2>
+        <span class="material-icons">task_alt</span>
+        Tasks
+    </h2>
+
+    <div class="task high">
+        <span class="material-icons">priority_high</span>
+        Complete Math Assignment
+    </div>
+
+    <div class="task medium">
+        <span class="material-icons">bolt</span>
+        Revise Physics Notes
+    </div>
+
+    <div class="task low">
+        <span class="material-icons">eco</span>
+        Read English Chapter
+    </div>
+</section>
+
+<section id="goals" class="section slide-up">
+    <h2>
+        <span class="material-icons">flag</span>
+        Goals
+    </h2>
+
+    <ul class="list">
+        <li>Study 5 hours daily</li>
+        <li>Complete assignments on time</li>
+        <li>Revise weekly</li>
+    </ul>
+</section>
+
+<section id="tips" class="section fade-in">
+    <h2>
+        <span class="material-icons">tips_and_updates</span>
+        Study Tips
+    </h2>
+
+    <div class="tip">
+        <span class="material-icons">timer</span>
+        Work–Break Cycle Method (25 + 5 min)
+    </div>
+
+    <div class="tip">
+        <span class="material-icons">do_not_disturb_on</span>
+        Avoid distractions
+    </div>
+
+    <div class="tip">
+        <span class="material-icons">bedtime</span>
+        Revise before sleeping
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Study Planner Pro</p>
+</footer>
+
+</body>
+</html>

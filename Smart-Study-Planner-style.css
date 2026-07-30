@@ -1,0 +1,352 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7ff;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* ================= MATERIAL ICONS ================= */
+.material-icons {
+    font-size: 18px;
+    vertical-align: middle;
+    margin-right: 6px;
+    transition: 0.3s ease;
+}
+
+.button .material-icons,
+.card .material-icons,
+.task .material-icons,
+.tip .material-icons {
+    font-size: 20px;
+}
+
+.navbar nav a .material-icons {
+    font-size: 16px;
+    margin-right: 4px;
+}
+
+.navbar nav a:hover .material-icons {
+    transform: scale(1.2);
+    color: #ffdd57;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4a63ff;
+    color: white;
+    padding: 12px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 1.3rem;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.navbar nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+}
+
+.navbar nav a:hover {
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+/* =================  HAMBURGER TOGGLE ================= */
+.nav-toggle {
+    display: none; 
+}
+
+.hamburger {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+    padding: 4px;
+    outline: none;
+}
+
+.hamburger .material-icons {
+    font-size: 32px !important;
+    color: #ffffff !important;
+    margin: 0 !important;
+}
+
+.hamburger .icon-close {
+    display: none; 
+}
+
+/* ================= HERO ================= */
+.hero {
+    position: relative;
+    height: 85vh;
+    background: url("Study_planner-image.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    animation: fadeIn 1.2s ease;
+}
+
+.hero h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-bottom: 20px;
+}
+
+/* ================= BUTTON ================= */
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 22px;
+    background: #4a63ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #2f49ff;
+    transform: scale(1.05);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 40px 10%;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 1.6rem;
+}
+
+/* ================= DASHBOARD ================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* ================= PROGRESS ================= */
+.bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.fill {
+    width: 70%;
+    height: 10px;
+    background: #4a63ff;
+    border-radius: 10px;
+}
+
+/* ================= TABLE ================= */
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.head {
+    background: #4a63ff;
+    color: white;
+    font-weight: bold;
+}
+
+/* ================= TASKS ================= */
+.task {
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.task:hover {
+    transform: translateX(4px);
+}
+
+.high { background: #ff4d4d; }
+.medium { background: #ffb84d; }
+.low { background: #4caf50; }
+
+/* ================= LIST ================= */
+.list {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.list li {
+    margin: 10px 0;
+}
+
+/* ================= TIPS ================= */
+.tip {
+    background: white;
+    padding: 14px;
+    margin: 10px 0;
+    border-left: 5px solid #4a63ff;
+    border-radius: 8px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.tip:hover {
+    transform: translateX(5px);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease;
+}
+
+.slide-up {
+    animation: fadeIn 1.2s ease;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 16px;
+    background: #222;
+    color: white;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        max-width: 280px;
+        height: 100vh;
+        background: #3952eb;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding-left: 30px;
+        gap: 25px;
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+        transition: right 0.4s ease-in-out;
+    }
+
+    
+    .nav-toggle:checked ~ .nav-menu {
+        right: 0;
+    }
+
+    
+    .nav-toggle:checked ~ .hamburger .icon-menu {
+        display: none;
+    }
+
+    .nav-toggle:checked ~ .hamburger .icon-close {
+        display: block !important;
+    }
+
+    .navbar nav a {
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+}
