@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Tournament 2026</title>
+    <link rel="stylesheet" href="Gaming-Tournament-style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1><span class="material-symbols-outlined">sports_esports</span> Gaming 2026</h1>
+    </div>
+
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </label>
+
+    
+    <nav class="nav-links" id="navLinks">
+        <a href="#home"><span class="material-symbols-outlined">home</span>Home</a>
+        <a href="#games"><span class="material-symbols-outlined">sports_esports</span>Games</a>
+        <a href="#register"><span class="material-symbols-outlined">person_add</span>Register</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Join the Ultimate Gaming Battle</h2>
+        <p>Compete with top players & win prizes!</p>
+        <a href="#register"><button>Register Now</button></a>
+    </div>
+</section>
+
+<section class="games" id="games">
+    <h2><span class="material-symbols-outlined">local_fire_department</span> Featured Games</h2>
+
+    <div class="game-grid">
+        <div class="card">
+            <img src="https://cdn1.epicgames.com/spt-assets/53ec4985296b4facbe3a8d8d019afba9/pubg-battlegrounds-16v1j.jpg?resize=1&w=480&h=270&quality=medium" alt="PUBG Shooter game">
+            <h3>PUBG</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbjQISJdhtFEczR-YN3GcWAG5WghJ7YIvLXw&s" alt="8 Ball pool">
+            <h3>8 Ball Pool</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRkcUMQajC4kDZHgUsJMpDUtM7uhgAX3lytg&s" alt="Ludo">
+            <h3>Ludo</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLr47t9mHg7oK-Dzp6KhBU4tlbVkQnAzwrXw&s" alt="FreeFire gameplay">
+            <h3>FreeFire</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS72s-znmsxzVtSR6gEnnaZ0EK2YO_lFeNk3w&s" alt="Tekken8">
+            <h3>Tekken 8</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://library.acropolis.org/wp-content/uploads/2014/05/Chess.jpg" alt="Chess">
+            <h3>Chess</h3>
+        </div>
+    </div>
+</section>
+
+<section class="register" id="register">
+    <h2><span class="material-symbols-outlined">edit_note</span> Register Now</h2>
+
+    <form action="#" method="POST">
+        <input type="text" name="fullName" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        
+        <select name="game" required>
+            <option value="">Select Game</option>
+            <option value="PUBG">PUBG</option>
+            <option value="8 BallPool">8 Ball Pool</option>
+            <option value="Ludo">Ludo</option>
+            <option value="FreeFire">FreeFire</option>
+            <option value="Tekken8">Tekken 8</option>
+            <option value="Chess">Chess</option>
+        </select>
+
+        <input type="number" name="age" placeholder="Age" min="13" max="100" required>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Gaming Tournament | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
