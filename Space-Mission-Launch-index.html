@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Mission Launch</title>
+    <link rel="stylesheet" href="Space-Mission-Launch-style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>
+        <span class="material-icons">rocket_launch</span>
+        Space Mission
+    </h1>
+
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+  
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle Navigation">
+        <span class="material-icons icon-open">menu</span>
+        <span class="material-icons icon-close">close</span>
+    </label>
+
+    <nav class="nav-links">
+        <a href="#">
+            <span class="material-icons">home</span> Home
+        </a>
+
+        <a href="#missions">
+            <span class="material-icons">public</span> Missions
+        </a>
+
+        <a href="#launch">
+            <span class="material-icons">rocket</span> Launch
+        </a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>
+            <span class="material-icons">travel_explore</span>
+            Explore the Universe
+        </h2>
+
+        <p>Join our next mission beyond Earth 🌍</p>
+
+        <button>
+            <span class="material-icons">rocket_launch</span>
+            Launch Now
+        </button>
+    </div>
+</section>
+
+<section class="missions" id="missions">
+    <h2>
+        <span class="material-icons">rocket</span>
+        Upcoming Missions
+    </h2>
+
+    <div class="mission-grid">
+
+        <div class="card">
+            <img src="https://space.gov.ae/app_themes/lg21016/images/EMM-new01.jpg" alt="Mars Mission">
+            <h3>
+                <span class="material-icons">public</span>
+                Mars Mission
+            </h3>
+        </div>
+
+        <div class="card">
+            <img src="https://c02.purpledshub.com/uploads/sites/48/2022/04/map-of-apollo-moonlanding-sites-6400d42.jpg?w=1200&webp=1" alt="Moon Landing">
+            <h3>
+                <span class="material-icons">brightness_3</span>
+                Moon Landing
+            </h3>
+        </div>
+
+        <div class="card">
+            <img src="https://ychef.files.bbci.co.uk/1280x720/p0fmznl6.jpg" alt="Space Station">
+            <h3>
+                <span class="material-icons">orbit</span>
+                Space Station
+            </h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="launch-section" id="launch">
+    <h2>
+        <span class="material-icons">rocket_launch</span>
+        Launch Simulation
+    </h2>
+
+    <div class="rocket-container">
+        <div class="rocket">🚀</div>
+    </div>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <span class="material-icons">calendar_today</span>
+            <span class="num">10</span>
+            <p>Days</p>
+        </div>
+
+        <div class="time-box">
+            <span class="material-icons">schedule</span>
+            <span class="num">23</span>
+            <p>Hours</p>
+        </div>
+
+        <div class="time-box">
+            <span class="material-icons">timer</span>
+            <span class="num">59</span>
+            <p>Minutes</p>
+        </div>
+
+        <div class="time-box">
+            <span class="material-icons">flash_on</span>
+            <span class="num sec">60</span>
+            <p>Seconds</p>
+        </div>
+
+    </div>
+
+    <button class="launch-btn">
+        <span class="material-icons">play_arrow</span>
+        Start Launch
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 Space Mission Program</p>
+</footer>
+
+</body>
+</html>
